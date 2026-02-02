@@ -1,0 +1,87 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Recette</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f4f6f8;
+            font-family: Arial, sans-serif;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            width: 420px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin-bottom: 12px;
+            padding: 8px;
+            background: #f1f1f1;
+            border-radius: 6px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .back {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .back a {
+            text-decoration: none;
+            padding: 8px 14px;
+            background: #007bff;
+            color: white;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <h1>Détails de la recette</h1>
+
+    <ul>
+        <li><label>Immatriculation :</label> {{ donnee.immatriculation }}</li>
+        <li><label>Nom du Chauffeur :</label> {{ donnee.nom_chauffeur }}</li>
+        <li><label>Note :</label> {{ donnee.note }}</li>
+        <li><label>Montant :</label> {{ donnee.montant }} FCFA</li>
+        <li><label>Date recette :</label> {{ donnee.date_recette }}</li>
+        <li><label>Date création :</label> {{ donnee.date_creation }}</li>
+        <li><label>Date mise à jour :</label> {{ donnee.date_misAjour }}</li>
+    </ul>
+
+    <div class="back">
+        <a href="javascript:history.back()">Retour</a>
+    </div>
+
+</div>
+
+</body>
+</html>
